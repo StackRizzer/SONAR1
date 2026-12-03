@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="studioBlue" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2b7de9" />
+      <stop offset="100%" stop-color="#1557b0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Google Studio-style rounded square with curved top-right cutout -->
+  <path
+    d="M 20 6 L 38 6 Q 41 23 58 26 L 58 44 Q 58 58 44 58 L 20 58 Q 6 58 6 44 L 6 20 Q 6 6 20 6 Z"
+    fill="url(#studioBlue)"
+  />
+
+  <!-- Top-right floating target ping inside the corner cutout -->
+  <circle cx="51" cy="13" r="5.5" fill="#2b7de9" />
+
+  <!-- SONAR radar origin dot -->
+  <circle cx="19" cy="45" r="4.2" fill="#ffffff" />
+
+  <!-- Inner & outer SONAR radar signal arcs -->
+  <path
+    d="M 19 31 A 14 14 0 0 1 33 45"
+    stroke="#ffffff"
+    stroke-width="4.2"
+    stroke-linecap="round"
+  />
+  <path
+    d="M 19 20 A 25 25 0 0 1 44 45"
+    stroke="#ffffff"
+    stroke-width="4.2"
+    stroke-linecap="round"
+    stroke-opacity="0.9"
+  />
+</svg>
